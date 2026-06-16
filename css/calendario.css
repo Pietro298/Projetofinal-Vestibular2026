@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo{
+width: 140px;
+height: auto;
+position: relative;
+top: 10px;
+margin: 10px;
+
+}
+.navegação{
+    display: flex;
+     align-items: center; 
+     
+     
+}
+header{
+    background-color: #E30613;
+     padding: 15px 40px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+    margin-left: 700px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #d62828;
+    border-radius: 25px;
+    padding: 10px 18px;
+    
+}
+nav a:hover{
+    background-color: #1E3A8A;
+    color: white ;}
+.cronograma{
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border-radius: 10px;
+}
+.cronograma th{
+    background: #ff2d55;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+html, body{
+     width: 100%;
+    overflow-x: hidden;
+}
+.cronograma td{
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 10px;
+}
+h1{
+    text-align: center;
+}
+.hora{
+    font-weight: bold;
+    background: #f8a5b5;
+}
+.pausa{
+     background: #e5e5e5;
+}
+footer{
+     background: linear-gradient( 135deg, #000000,#f40101);
+     color: white;
+       text-align:center;
+       padding: 30px 20px;
+       margin-top: 50px;
+       width: 100%;
+      
+
+
+}
+ .voltar{
+     display: inline-block;
+    margin: 20px 0 20px 40px;
+
+    padding: 8px 12px;
+    font-size: 14px;
+
+    background-color: #1E3A8A;
+    color: white;
+    text-decoration: none;
+
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+
+    width: fit-content;}
+body{
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-family: 'Open Sans', sans-serif;
+}
+main{
+    flex: 1;
+}

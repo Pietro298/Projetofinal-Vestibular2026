@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.logo{
+width: 140px;
+height: auto;
+position: relative;
+top: 10px;
+margin: 10px;
+
+}
+.navegação{
+    display: flex;
+     align-items: center; 
+     
+    
+     
+     
+}
+
+    
+nav{
+    display: flex;
+    gap: 30px;
+    margin-left: 700px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #d62828;
+    border-radius: 25px;
+    padding: 10px 18px;
+    
+}
+nav a:hover{
+    background-color: #1E3A8A;
+    color: white ;
+}
+header{
+    background-color: #E30613;
+    padding: 15px 40px;
+}
+body{
+     background: #f4f6f9;
+}
+.container{
+    display: block;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+}
+
+.disciplinas{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+.card{
+
+ display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+
+  
+}
+.card img{
+    
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.card-content{
+   display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+.card-content p{
+  color: #555;
+  line-height: 1.5;
+}
+.card.left{
+  flex-direction: row;
+}
+.card.right{
+  flex-direction: row-reverse;
+}
+
+.btn{
+    display: inline-block;
+  background: #E30613;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  width: fit-content;
+  transition: 0.3s;
+   align-self: flex-start;
+}
+
+
+
+
+ .voltar{
+     display: inline-block;
+    margin: 20px 0 20px 40px;
+
+    padding: 8px 12px;
+    font-size: 14px;
+
+    background-color: #1E3A8A;
+    color: white;
+    text-decoration: none;
+
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+
+    width: fit-content;}
+
+
+
+
+
+footer{
+     background: linear-gradient( 135deg, #000000,#f40101);
+     color: white;
+       text-align:center;
+       padding: 30px 20px;
+       margin-top: 50px;
+       width: 100%;
+      
+
+
+}
